@@ -1,0 +1,154 @@
+[
+  {
+    "id": "c1c5e6cf-3218-4ded-9c1e-e53096a10077",
+    "input": {
+      "dailyRate": 3,
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-18",
+      "insurance": "basic",
+      "driverAge": 21
+    },
+    "result": {
+      "days": 3,
+      "weekendDays": 0,
+      "subtotal": 9,
+      "fees": 9000,
+      "deposit": 2702.7,
+      "total": 9009
+    },
+    "createdAt": "2026-12-14T14:46:46.374Z"
+  },
+  {
+    "id": "cccea078-1a98-4882-acf9-1044df933d0d",
+    "input": {
+      "dailyRate": 10000,
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-17",
+      "insurance": "basic",
+      "driverAge": 23
+    },
+    "result": {
+      "days": 3,
+      "weekendDays": 0,
+      "subtotal": 30000,
+      "fees": 0,
+      "deposit": 9000,
+      "total": 30000
+    },
+    "createdAt": "2026-12-14T14:47:39.591Z"
+  },
+  {
+    "id": "ca6adf10-1b08-4d50-9fa8-a34a558904fa",
+    "input": {
+      "dailyRate": 30000,
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-20",
+      "insurance": "full",
+      "driverAge": 12
+    },
+    "result": {
+      "days": 1,
+      "weekendDays": 1,
+      "subtotal": 30000,
+      "fees": 18000,
+      "deposit": 14400,
+      "total": 48000
+    },
+    "createdAt": "2026-12-14T14:48:40.468Z"
+  },
+  {
+    "id": "a6c7bd34-9ebe-4914-8388-45e1bf051557",
+    "input": {
+      "dailyRate": 10000,
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-17",
+      "insurance": "basic",
+      "driverAge": 25
+    },
+    "result": {
+      "days": 3,
+      "weekendDays": 0,
+      "subtotal": 30000,
+      "fees": 0,
+      "deposit": 9000,
+      "total": 30000
+    },
+    "createdAt": "2026-12-14T14:49:22.665Z"
+  },
+  {
+    "id": "fb443b00-6ed1-4f5f-a067-e3f7dd73f406",
+    "input": {
+      "dailyRate": 10000,
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-17",
+      "insurance": "basic",
+      "driverAge": 25
+    },
+    "result": {
+      "days": 3,
+      "weekendDays": 0,
+      "subtotal": 30000,
+      "fees": 0,
+      "deposit": 9000,
+      "total": 30000
+    },
+    "createdAt": "2026-12-14T14:53:29.666Z"
+  },
+  {
+    "id": "4e980bed-b781-449a-bd0f-92110d45603c",
+    "input": {
+      "dailyRate": 10000,
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-19",
+      "insurance": "basic",
+      "driverAge": 56
+    },
+    "result": {
+      "days": 5,
+      "weekendDays": 0,
+      "subtotal": 50000,
+      "fees": 0,
+      "deposit": 15000,
+      "total": 50000
+    },
+    "createdAt": "2026-12-14T15:08:38.148Z"
+  },
+  {
+    "id": "d44755cc-1173-4358-ba3e-fb97f23f5913",
+    "input": {
+      "dailyRate": 10000,
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-17",
+      "insurance": "basic",
+      "driverAge": 25
+    },
+    "result": {
+      "days": 3,
+      "weekendDays": 0,
+      "subtotal": 30000,
+      "fees": 0,
+      "deposit": 9000,
+      "total": 30000
+    },
+    "createdAt": "2026-12-14T15:58:47.669Z"
+  },
+  {
+    "id": "e1592ea3-7e75-4316-9e12-4dea225a5fb5",
+    "input": {
+      "dailyRate": 10000,
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-17",
+      "insurance": "basic",
+      "driverAge": 25
+    },
+    "result": {
+      "days": 3,
+      "weekendDays": 0,
+      "subtotal": 30000,
+      "fees": 0,
+      "deposit": 9000,
+      "total": 30000
+    },
+    "createdAt": "2026-12-14T16:00:05.396Z"
+  }
+]
